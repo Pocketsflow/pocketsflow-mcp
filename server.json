@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Pocketsflow/pocketsflow-mcp",
+  "title": "Pocketsflow",
+  "description": "Run a Pocketsflow store from your AI: products, orders, checkout, email.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.pocketsflow.com/mcp",
+  "repository": {
+    "url": "https://github.com/Pocketsflow/pocketsflow-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.pocketsflow.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.pocketsflow.com/mcp"
+    }
+  ]
+}
